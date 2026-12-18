@@ -35,7 +35,6 @@ function App() {
       <div className="song-marquee">
         <scrolling-content speed="60" fade>
           <scrolling-track>
-            <span>Jingle Bells</span>
             <span>Silent Night</span>
             <span>We Wish You a Merry Christmas</span>
             <span>White Christmas</span>
@@ -48,7 +47,6 @@ function App() {
           <scrolling-track>
             <span>Feliz Navidad</span>
             <span>Let It Snow!</span>
-            <span>Silent Night</span>
             <span>Rudolph the Red-Nosed Reindeer</span>
             <span>Frosty the Snowman</span>
             <span>O Holy Night</span>
@@ -67,7 +65,6 @@ function App() {
 
         <scrolling-content speed="30" fade direction="right">
           <scrolling-track>
-            <span>Jingle Bell Rock</span>
             <span>The 12 Days of Christmas</span>
             <span>Santa Claus Is Coming to Town</span>
             <span>Jingle Bells</span>
